@@ -1,9 +1,8 @@
-
 # Python Programming and Data Analytics Practice
 
 ## Overview
 
-This repository contains hands-on Python assignments and practical exercises focused on data manipulation, data cleaning, ETL operations, probability, and statistical analysis using Python libraries.
+This repository contains hands-on Python assignments and practical exercises focused on data manipulation, data cleaning, ETL operations, probability, statistical analysis, and data visualization using Python libraries.
 
 The objective is to strengthen programming fundamentals and develop practical experience in solving data-related problems.
 
@@ -73,10 +72,9 @@ This assignment focuses on performing **Extract, Transform, and Load (ETL)** ope
 
 #### 3. Aggregation
 
-- Calculate total revenue by region.
-- Calculate total revenue by product.
-- Identify the highest-revenue product.
-- Calculate average transaction value.
+- Perform employee data aggregation.
+- Calculate department-wise employee statistics.
+- Analyze salary-related information.
 
 #### 4. Loading
 
@@ -115,7 +113,6 @@ The exercises cover practical scenarios involving customer purchasing behavior, 
 | `Question-03.ipynb` | Titanic survival probability based on gender |
 | `Question-04.ipynb` | Medical test probability and Bayes' Theorem |
 | `Question-05.ipynb` | Student performance probability based on gender |
-
 
 ## Questions and Tasks
 
@@ -218,6 +215,132 @@ Create the following dataset using Pandas.
 
 ---
 
+# Day 03 – Covariance, Correlation and Outlier Detection
+
+## Overview
+
+This section focuses on statistical analysis using Python. The exercises explore covariance and correlation between numerical variables, data visualization, and outlier detection and handling using the Interquartile Range (IQR) method.
+
+Two different datasets are used to practice these statistical concepts: employee-related data and the Iris dataset.
+
+## Files Included
+
+| File | Description |
+|---|---|
+| `Question-01.ipynb` | Covariance, correlation, and outlier analysis using years of experience and salary |
+| `Question-02.ipynb` | Covariance, correlation, and outlier analysis using the Iris dataset |
+
+## Questions and Tasks
+
+### Question 01 – Employee Data Analysis
+
+- Analyze the relationship between years of experience and salary.
+- Calculate covariance between numerical variables.
+- Calculate correlation to understand the strength and direction of the relationship.
+- Visualize relationships using scatter plots.
+- Identify outliers using the IQR method.
+- Visualize outliers using box plots.
+- Perform outlier handling.
+
+**Concepts:** Covariance, Correlation, Scatter Plot, IQR, and Outlier Detection.
+
+### Question 02 – Iris Dataset Analysis
+
+Using the Iris dataset available through Seaborn, analyze the relationship between `sepal_length` and `petal_length`.
+
+**Tasks:**
+
+- Import Pandas, NumPy, Seaborn, and Matplotlib.
+- Load the Iris dataset using Seaborn.
+- Select `sepal_length` and `petal_length` variables.
+- Calculate covariance using NumPy.
+- Calculate correlation using Pandas.
+- Visualize the relationship using a scatter plot.
+- Calculate quartiles and IQR for outlier detection.
+- Filter the dataset to handle outliers.
+- Compare the original and filtered dataset shapes.
+- Recalculate correlation after outlier filtering.
+- Visualize distributions using box plots.
+
+**Concepts:** Covariance, Pearson Correlation, IQR, Outlier Handling, Scatter Plot, and Box Plot.
+
+## Key Concepts Covered
+
+- Covariance
+- Pearson Correlation
+- Positive and Negative Correlation
+- Scatter Plot Visualization
+- Iris Dataset
+- Outlier Detection
+- Interquartile Range (IQR)
+- Box Plot
+- Data Filtering
+- Statistical Analysis
+- Data Preprocessing
+
+---
+
+# Day 04 – Normal Distribution and Normality Testing
+
+## Overview
+
+This section focuses on generating random numbers from a normal distribution and analyzing their statistical properties using Python. It also explores visualizing distributions, performing normality tests, and comparing normally distributed data with skewed data.
+
+## Files Included
+
+| File | Description |
+|---|---|
+| `Normal_Distribution.ipynb` | Random data generation, normal distribution analysis, and normality testing |
+
+## Tasks Performed
+
+### 1. Generating Normally Distributed Data
+
+- Generate 1,000 random numbers using NumPy.
+- Set the mean to 50 and standard deviation to 10.
+- Display the first 10 generated values.
+
+### 2. Descriptive Statistical Analysis
+
+- Calculate mean, median, and mode.
+- Analyze the statistical properties of generated data.
+
+### 3. Data Visualization
+
+- Create histograms to visualize the distribution.
+- Use Seaborn to visualize data with a Kernel Density Estimate (KDE).
+- Experiment with different histogram bins and density settings.
+
+### 4. Normality Testing
+
+- Perform the Shapiro–Wilk normality test.
+- Examine the test statistic and p-value.
+- Interpret the p-value using a significance level of 0.05.
+
+### 5. Normal and Skewed Distribution Comparison
+
+- Generate normally distributed data.
+- Create skewed data by transforming generated values.
+- Compare mean, median, and mode.
+- Visualize both distributions using histograms.
+- Perform the Shapiro–Wilk test on the skewed data.
+
+## Key Concepts Covered
+
+- Normal Distribution
+- Random Number Generation
+- Mean, Median, and Mode
+- Histogram
+- Kernel Density Estimate (KDE)
+- Shapiro–Wilk Test
+- P-value Interpretation
+- Significance Level
+- Skewed Distribution
+- Normality Testing
+- Statistical Data Visualization
+
+---
+
 ## How to Run
 
 ### 1. Install Required Libraries
@@ -249,9 +372,13 @@ Make sure the required CSV files are available in the same working directory whe
 - Practiced data cleaning and preprocessing techniques.
 - Learned to perform filtering, statistical analysis, and aggregation.
 - Understood probability and conditional probability.
-- Applied Bayes' Theorem to a real-world medical testing scenario.
+- Applied Bayes' Theorem to a medical testing scenario.
+- Explored covariance and correlation between numerical variables.
+- Learned to identify and handle outliers using the IQR method.
+- Generated and analyzed normally distributed and skewed data.
+- Performed normality testing and interpreted p-values.
 - Developed problem-solving skills through practical exercises.
 
 ---
 
-**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Probability | Conditional Probability | Bayes' Theorem | Data Analytics
+**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Probability | Conditional Probability | Bayes' Theorem | Covariance | Correlation | Outlier Detection | Normal Distribution | Statistical Analysis | Data Analytics
