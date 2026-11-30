@@ -341,6 +341,77 @@ This section focuses on generating random numbers from a normal distribution and
 
 ---
 
+# Day 05 – Descriptive Statistics and Sales Data Analysis
+
+## Overview
+
+This section focuses on descriptive statistical analysis using Python and Pandas. The exercise uses a sales dataset to understand data structure, perform data exploration, calculate measures of central tendency and dispersion, analyze skewness and kurtosis, and visualize frequency distributions.
+
+## Files Included
+
+| File | Description |
+|---|---|
+| `descriptive_statistics.ipynb` | Jupyter Notebook covering descriptive statistics and sales data analysis |
+| `k_circle_sales.csv` | Sales dataset used for statistical analysis |
+
+## Tasks and Questions
+
+### Part A – Loading and Understanding Data
+
+1. Load the `k_circle_sales.csv` dataset using Pandas.
+2. Display the first 5 rows of the dataset.
+3. Display the last 5 rows of the dataset.
+4. Find the total number of rows and columns.
+5. Display the data types of all columns.
+6. Display all column names.
+7. Generate the statistical description of the dataset using `describe()`.
+
+### Part B – Data Analysis
+
+8. Count the values in the `Item_Fat_Content` column.
+9. Find all unique values in the `Item_Type` column.
+10. Replace `LF` with `Low Fat` and `reg` with `Regular` in the `Item_Fat_Content` column.
+11. Find the mean weight of all Soft Drinks.
+12. Find the mean weight of items whose profit is greater than 10.5.
+
+### Part C – Measures of Dispersion
+
+13. Calculate the Interquartile Range (IQR) of `Item_MRP`.
+14. Find the 30th percentile of `Item_MRP`.
+15. Calculate the variance of `Item_MRP`.
+16. Calculate the standard deviation of `Item_MRP`.
+17. Calculate the coefficient of variation (CV) of `Item_MRP`.
+
+### Part D – Skewness and Kurtosis
+
+18. Calculate the skewness of `Item_Weight`.
+19. Calculate the kurtosis of `Item_Weight`.
+20. Calculate the skewness of `Profit`.
+21. Calculate the kurtosis of `Profit`.
+
+### Part E – Data Visualization
+
+22. Prepare a histogram to visualize the frequency distribution of `Item_Type`.
+
+## Key Concepts Covered
+
+- Data Loading and Exploration
+- Pandas DataFrame Operations
+- Descriptive Statistics
+- Statistical Summary
+- Percentiles and Quartiles
+- Interquartile Range (IQR)
+- Variance
+- Standard Deviation
+- Coefficient of Variation
+- Skewness
+- Kurtosis
+- Histogram
+- Data Visualization
+- Sales Data Analysis
+
+---
+
 ## How to Run
 
 ### 1. Install Required Libraries
@@ -377,8 +448,10 @@ Make sure the required CSV files are available in the same working directory whe
 - Learned to identify and handle outliers using the IQR method.
 - Generated and analyzed normally distributed and skewed data.
 - Performed normality testing and interpreted p-values.
+- Practiced descriptive statistical analysis using real-world sales data.
+- Calculated measures of dispersion, skewness, and kurtosis.
 - Developed problem-solving skills through practical exercises.
 
 ---
 
-**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Probability | Conditional Probability | Bayes' Theorem | Covariance | Correlation | Outlier Detection | Normal Distribution | Statistical Analysis | Data Analytics
+**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Probability | Conditional Probability | Bayes' Theorem | Covariance | Correlation | Outlier Detection | Normal Distribution | Descriptive Statistics | Skewness | Kurtosis | Data Analytics
