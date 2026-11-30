@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains hands-on Python assignments and practical exercises focused on data manipulation, data cleaning, ETL operations, probability, statistical analysis, and data visualization using Python libraries.
+This repository contains hands-on Python assignments and practical exercises focused on data manipulation, data cleaning, ETL operations, probability, statistical analysis, sampling techniques, and data visualization using Python libraries.
 
 The objective is to strengthen programming fundamentals and develop practical experience in solving data-related problems.
 
@@ -15,6 +15,7 @@ The objective is to strengthen programming fundamentals and develop practical ex
 - Matplotlib
 - Seaborn
 - SciPy
+- Scikit-learn
 
 ---
 
@@ -412,12 +413,98 @@ This section focuses on descriptive statistical analysis using Python and Pandas
 
 ---
 
+# Day 06 – Sampling Techniques Using Python
+
+## Overview
+
+This section focuses on understanding and implementing different sampling techniques using Python and Pandas. The exercise uses a student dataset to explore population data, select representative samples, and compare sampling techniques based on sample size and average examination scores.
+
+## Files Included
+
+| File | Description |
+|---|---|
+| `Sampling.ipynb` | Jupyter Notebook covering different sampling techniques and their comparison |
+| `students.csv` | Student dataset used for sampling analysis |
+
+## Questions and Tasks
+
+### Question 01 – Load and Explore Dataset
+
+1. Import Pandas and NumPy.
+2. Load the `students.csv` dataset.
+3. Display the first 5 records.
+4. Find the number of rows and columns.
+5. Display all column names.
+6. Check for missing values.
+7. Display the statistical summary.
+
+### Question 02 – Simple Random Sampling
+
+1. Select 100 random students from the dataset.
+2. Display the selected records.
+3. Calculate the average exam score of the sample.
+4. Compare the sample average with the population average.
+
+### Question 03 – Systematic Sampling
+
+1. Select every 5th student from the dataset.
+2. Display the selected records.
+3. Find the total number of selected students.
+4. Calculate the average exam score.
+5. Compare it with the original dataset's average exam score.
+
+### Question 04 – Stratified Sampling
+
+Use the `gender` column.
+
+1. Group students based on gender.
+2. Perform stratified sampling by selecting 20% of students from each gender group.
+3. Display the selected records.
+4. Count the number of students selected from each gender.
+5. Calculate the average exam score of the stratified sample.
+
+### Question 05 – Cluster Sampling
+
+Use the `academic_level` column.
+
+1. Divide students into clusters based on academic level.
+2. Display all available clusters.
+3. Randomly select one academic-level cluster.
+4. Display all students belonging to the selected cluster.
+5. Calculate the average exam score of the selected cluster.
+
+### Question 06 – Compare Sampling Techniques
+
+1. Compare all four sampling techniques.
+2. Calculate the sample size for each technique.
+3. Compare the average exam scores.
+4. Identify which sampling technique gives the closest average exam score to the population.
+
+## Key Concepts Covered
+
+- Population and Sample
+- Dataset Exploration
+- Simple Random Sampling
+- Systematic Sampling
+- Stratified Sampling
+- Cluster Sampling
+- GroupBy Operations
+- Random Sampling
+- Sample Size Calculation
+- Population Mean
+- Sample Mean
+- Sampling Comparison
+- Pandas DataFrame Operations
+- Statistical Analysis
+
+---
+
 ## How to Run
 
 ### 1. Install Required Libraries
 
 ```bash
-pip install pandas numpy matplotlib seaborn scipy jupyter
+pip install pandas numpy matplotlib seaborn scipy scikit-learn jupyter
 ```
 
 ### 2. Launch Jupyter Notebook
@@ -450,8 +537,10 @@ Make sure the required CSV files are available in the same working directory whe
 - Performed normality testing and interpreted p-values.
 - Practiced descriptive statistical analysis using real-world sales data.
 - Calculated measures of dispersion, skewness, and kurtosis.
+- Implemented simple random, systematic, stratified, and cluster sampling.
+- Compared sample sizes and average examination scores.
 - Developed problem-solving skills through practical exercises.
 
 ---
 
-**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Probability | Conditional Probability | Bayes' Theorem | Covariance | Correlation | Outlier Detection | Normal Distribution | Descriptive Statistics | Skewness | Kurtosis | Data Analytics
+**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Probability | Conditional Probability | Bayes' Theorem | Covariance | Correlation | Outlier Detection | Normal Distribution | Descriptive Statistics | Skewness | Kurtosis | Sampling Techniques | Data Analytics
