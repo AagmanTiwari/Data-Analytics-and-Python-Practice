@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains hands-on Python assignments and practical exercises focused on data manipulation, data cleaning, ETL operations, probability, statistical analysis, sampling techniques, and data visualization using Python libraries.
+This repository contains hands-on Python assignments and practical exercises focused on data manipulation, data cleaning, ETL operations, probability, statistical analysis, sampling techniques, hypothesis testing, and data visualization using Python libraries.
 
 The objective is to strengthen programming fundamentals and develop practical experience in solving data-related problems.
 
@@ -16,6 +16,7 @@ The objective is to strengthen programming fundamentals and develop practical ex
 - Seaborn
 - SciPy
 - Scikit-learn
+- Statsmodels
 
 ---
 
@@ -27,12 +28,12 @@ This assignment focuses on performing **Extract, Transform, and Load (ETL)** ope
 
 ## Files Included
 
-| File | Description |
-|---|---|
-| `Question_01.ipynb` | Employee dataset creation and data manipulation |
-| `Question_02.ipynb` | Employee salary dataset ETL operations |
-| `employee_salary.csv` | Original employee salary dataset |
-| `cleaned_Employee.csv` | Cleaned and processed employee dataset |
+| File                   | Description                                     |
+| ---------------------- | ----------------------------------------------- |
+| `Question_01.ipynb`    | Employee dataset creation and data manipulation |
+| `Question_02.ipynb`    | Employee salary dataset ETL operations          |
+| `employee_salary.csv`  | Original employee salary dataset                |
+| `cleaned_Employee.csv` | Cleaned and processed employee dataset          |
 
 ## Tasks Performed
 
@@ -107,12 +108,12 @@ The exercises cover practical scenarios involving customer purchasing behavior, 
 
 ## Files Included
 
-| File | Description |
-|---|---|
-| `Question-01.ipynb` | Customer purchase probability based on gender |
-| `Question-02.ipynb` | Student passing probability based on gender |
-| `Question-03.ipynb` | Titanic survival probability based on gender |
-| `Question-04.ipynb` | Medical test probability and Bayes' Theorem |
+| File                | Description                                     |
+| ------------------- | ----------------------------------------------- |
+| `Question-01.ipynb` | Customer purchase probability based on gender   |
+| `Question-02.ipynb` | Student passing probability based on gender     |
+| `Question-03.ipynb` | Titanic survival probability based on gender    |
+| `Question-04.ipynb` | Medical test probability and Bayes' Theorem     |
 | `Question-05.ipynb` | Student performance probability based on gender |
 
 ## Questions and Tasks
@@ -122,9 +123,9 @@ The exercises cover practical scenarios involving customer purchasing behavior, 
 A company collected purchase information from 100 customers.
 
 | Gender | Purchased | Not Purchased |
-|---|---:|---:|
-| Male | 30 | 20 |
-| Female | 35 | 15 |
+| ------ | --------: | ------------: |
+| Male   |        30 |            20 |
+| Female |        35 |            15 |
 
 **Task:**
 
@@ -160,12 +161,12 @@ Using the Titanic dataset, calculate the probability of survival given that the 
 
 A hospital conducted a health screening of 1,000 people.
 
-| Category | Number of People |
-|---|---:|
-| People with disease | 200 |
-| People without disease | 800 |
-| Tested positive among diseased | 180 |
-| Tested positive among healthy | 80 |
+| Category                       | Number of People |
+| ------------------------------ | ---------------: |
+| People with disease            |              200 |
+| People without disease         |              800 |
+| Tested positive among diseased |              180 |
+| Tested positive among healthy  |               80 |
 
 **Tasks:**
 
@@ -181,17 +182,17 @@ A hospital conducted a health screening of 1,000 people.
 Create the following dataset using Pandas.
 
 | Student | Gender | Passed |
-|---|---|---|
-| A | Male | Yes |
-| B | Female | Yes |
-| C | Male | No |
-| D | Female | Yes |
-| E | Male | Yes |
-| F | Female | No |
-| G | Male | Yes |
-| H | Female | No |
-| I | Male | No |
-| J | Female | Yes |
+| ------- | ------ | ------ |
+| A       | Male   | Yes    |
+| B       | Female | Yes    |
+| C       | Male   | No     |
+| D       | Female | Yes    |
+| E       | Male   | Yes    |
+| F       | Female | No     |
+| G       | Male   | Yes    |
+| H       | Female | No     |
+| I       | Male   | No     |
+| J       | Female | Yes    |
 
 **Tasks:**
 
@@ -226,10 +227,10 @@ Two different datasets are used to practice these statistical concepts: employee
 
 ## Files Included
 
-| File | Description |
-|---|---|
+| File                | Description                                                                        |
+| ------------------- | ---------------------------------------------------------------------------------- |
 | `Question-01.ipynb` | Covariance, correlation, and outlier analysis using years of experience and salary |
-| `Question-02.ipynb` | Covariance, correlation, and outlier analysis using the Iris dataset |
+| `Question-02.ipynb` | Covariance, correlation, and outlier analysis using the Iris dataset               |
 
 ## Questions and Tasks
 
@@ -289,8 +290,8 @@ This section focuses on generating random numbers from a normal distribution and
 
 ## Files Included
 
-| File | Description |
-|---|---|
+| File                        | Description                                                                 |
+| --------------------------- | --------------------------------------------------------------------------- |
 | `Normal_Distribution.ipynb` | Random data generation, normal distribution analysis, and normality testing |
 
 ## Tasks Performed
@@ -350,10 +351,10 @@ This section focuses on descriptive statistical analysis using Python and Pandas
 
 ## Files Included
 
-| File | Description |
-|---|---|
+| File                           | Description                                                              |
+| ------------------------------ | ------------------------------------------------------------------------ |
 | `descriptive_statistics.ipynb` | Jupyter Notebook covering descriptive statistics and sales data analysis |
-| `k_circle_sales.csv` | Sales dataset used for statistical analysis |
+| `k_circle_sales.csv`           | Sales dataset used for statistical analysis                              |
 
 ## Tasks and Questions
 
@@ -421,10 +422,10 @@ This section focuses on understanding and implementing different sampling techni
 
 ## Files Included
 
-| File | Description |
-|---|---|
+| File             | Description                                                                  |
+| ---------------- | ---------------------------------------------------------------------------- |
 | `Sampling.ipynb` | Jupyter Notebook covering different sampling techniques and their comparison |
-| `students.csv` | Student dataset used for sampling analysis |
+| `students.csv`   | Student dataset used for sampling analysis                                   |
 
 ## Questions and Tasks
 
@@ -499,12 +500,89 @@ Use the `academic_level` column.
 
 ---
 
+# Day 07 – Hypothesis Testing Using Python
+
+## Overview
+
+This section focuses on performing statistical hypothesis tests using Python. The exercises use the Iris dataset to understand correlation-based hypothesis testing and one-sample Z-testing.
+
+## Files Included
+
+| File                       | Description                                                   |
+| -------------------------- | ------------------------------------------------------------- |
+| `HypothesisTesting.ipynb`  | Pearson correlation hypothesis testing using the Iris dataset |
+| `HypothesisTesting1.ipynb` | One-sample Z-test using Iris petal length                     |
+| `iris.csv`                 | Iris dataset used for correlation analysis                    |
+
+## Questions and Tasks
+
+### Question 01 – Pearson Correlation Hypothesis Test
+
+Using the Iris dataset, analyze the relationship between `petal_length` and `petal_width`.
+
+**Hypotheses:**
+
+- **Null Hypothesis (H₀):** There is no significant correlation between petal length and petal width (\(\rho = 0\)).
+- **Alternative Hypothesis (H₁):** There is a significant correlation between petal length and petal width (\(\rho \neq 0\)).
+
+**Tasks:**
+
+- Load the Iris dataset from `iris.csv`.
+- Analyze `petal_length` and `petal_width`.
+- Visualize the relationship using a scatter plot.
+- Calculate the Pearson correlation coefficient.
+- Perform the Pearson correlation hypothesis test using `scipy.stats.pearsonr`.
+- Display the correlation coefficient and p-value.
+- Interpret the test result using a significance level of 0.05.
+
+**Concepts:** Pearson Correlation, Hypothesis Testing, Null Hypothesis, Alternative Hypothesis, P-value, and Significance Level.
+
+### Question 02 – One-Sample Z-Test
+
+Perform a one-sample two-tailed Z-test to determine whether the mean petal length of the Iris dataset is equal to 3.5 cm.
+
+**Hypotheses:**
+
+- **Null Hypothesis (H₀):** The population mean petal length is equal to 3.5 cm (\(\mu = 3.5\)).
+- **Alternative Hypothesis (H₁):** The population mean petal length is not equal to 3.5 cm (\(\mu \neq 3.5\)).
+
+**Tasks:**
+
+- Load the Iris dataset using `sklearn.datasets.load_iris()`.
+- Create a Pandas DataFrame using the dataset features.
+- Select the `petal length (cm)` column.
+- Perform a one-sample Z-test using `statsmodels.stats.weightstats.ztest`.
+- Set the hypothesized population mean to 3.5.
+- Display the Z-statistic and p-value.
+- Apply the decision rule using a significance level of 0.05.
+
+**Concepts:** One-Sample Z-Test, Two-Tailed Test, Population Mean, Z-Statistic, P-value, and Hypothesis Testing.
+
+## Key Concepts Covered
+
+- Statistical Hypothesis Testing
+- Null Hypothesis (H₀)
+- Alternative Hypothesis (H₁)
+- Pearson Correlation Test
+- One-Sample Z-Test
+- Two-Tailed Test
+- Correlation Coefficient
+- Z-Statistic
+- P-value
+- Significance Level
+- Decision Rule
+- SciPy
+- Statsmodels
+- Iris Dataset
+
+---
+
 ## How to Run
 
 ### 1. Install Required Libraries
 
 ```bash
-pip install pandas numpy matplotlib seaborn scipy scikit-learn jupyter
+pip install pandas numpy matplotlib seaborn scipy scikit-learn statsmodels jupyter
 ```
 
 ### 2. Launch Jupyter Notebook
@@ -539,8 +617,12 @@ Make sure the required CSV files are available in the same working directory whe
 - Calculated measures of dispersion, skewness, and kurtosis.
 - Implemented simple random, systematic, stratified, and cluster sampling.
 - Compared sample sizes and average examination scores.
+- Practiced Pearson correlation hypothesis testing.
+- Performed a one-sample Z-test using Python.
+- Learned to formulate null and alternative hypotheses.
+- Interpreted test statistics and p-values.
 - Developed problem-solving skills through practical exercises.
 
 ---
 
-**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Probability | Conditional Probability | Bayes' Theorem | Covariance | Correlation | Outlier Detection | Normal Distribution | Descriptive Statistics | Skewness | Kurtosis | Sampling Techniques | Data Analytics
+**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Probability | Conditional Probability | Bayes' Theorem | Covariance | Correlation | Outlier Detection | Normal Distribution | Descriptive Statistics | Skewness | Kurtosis | Sampling Techniques | Hypothesis Testing | Pearson Correlation Test | Z-Test | Data Analytics
