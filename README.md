@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains hands-on Python assignments and practical exercises focused on data manipulation, data cleaning, ETL operations, probability, statistical analysis, sampling techniques, hypothesis testing, and data visualization using Python libraries.
+This repository contains hands-on Python assignments and practical exercises focused on data manipulation, data cleaning, ETL operations, probability, statistical analysis, sampling techniques, hypothesis testing, predictive modelling, and data visualization using Python libraries.
 
 The objective is to strengthen programming fundamentals and develop practical experience in solving data-related problems.
 
@@ -577,6 +577,118 @@ Perform a one-sample two-tailed Z-test to determine whether the mean petal lengt
 
 ---
 
+# Day 08 – Predictive Modelling Using Decision Tree Classifier
+
+## Overview
+
+This section focuses on building a predictive machine learning model using Python and Scikit-learn. The exercise uses a customer dataset to predict whether a customer will subscribe to a bank term deposit based on customer information and previous campaign outcomes.
+
+A Decision Tree Classifier is implemented to understand the machine learning workflow, analyze customer data, visualize decision-making, extract decision rules, and make predictions for new customers.
+
+## Files Included
+
+| File                         | Description                                                                     |
+| ---------------------------- | ------------------------------------------------------------------------------- |
+| `Predictive Modelling.ipynb` | Jupyter Notebook covering predictive modelling using a Decision Tree Classifier |
+
+## Objective
+
+Predict whether a customer will subscribe to a bank term deposit.
+
+The dataset contains the following attributes:
+
+- Age
+- Job
+- Account Balance
+- Previous Campaign Outcome
+
+**Target Variable:** `Subscribed`
+
+- Yes – Customer subscribes.
+- No – Customer does not subscribe.
+
+## Steps and Tasks
+
+### Step 01 – Import Required Libraries
+
+- Import Pandas for dataset creation and manipulation.
+- Import Scikit-learn for machine learning operations.
+- Import Matplotlib for decision tree visualization.
+
+### Step 02 – Create the Dataset
+
+- Create a customer dataset using Python.
+- Convert the dataset into a Pandas DataFrame.
+- Display customer information.
+
+### Step 03 – Correlation Analysis
+
+- Convert categorical variables into numerical format using `pd.get_dummies()`.
+- Calculate the correlation matrix.
+- Analyze the correlation of attributes with the target variable.
+
+### Step 04 – Customer Age Group Analysis
+
+- Create age groups using `pd.cut()`.
+- Categorize customers into Young, Middle, and Senior groups.
+- Analyze subscription counts across age groups.
+
+### Step 05 – Build the Decision Tree Classifier
+
+- Import `DecisionTreeClassifier` and `train_test_split`.
+- Separate independent variables (X) and the target variable (y).
+- Prepare the input features for model training.
+- Divide the dataset into training and testing sets.
+- Build a Decision Tree Classifier with a controlled depth.
+- Train the model using training data.
+
+### Step 06 – Visualize the Decision Tree
+
+- Import `plot_tree` from Scikit-learn.
+- Visualize the trained decision tree.
+- Display feature names and class labels.
+
+### Step 07 – Extract IF-THEN Decision Rules
+
+- Import `export_text`.
+- Extract decision rules from the trained model.
+- Understand how the model makes predictions.
+
+### Step 08 – Predict for a New Customer
+
+- Create a new customer record.
+- Encode categorical variables.
+- Align the new customer's features with the training data.
+- Predict whether the customer will subscribe.
+
+### Step 09 – Probability Estimation
+
+- Use `predict_proba()` to estimate prediction probabilities.
+- Display the probability of the customer not subscribing.
+- Display the probability of the customer subscribing.
+
+## Key Concepts Covered
+
+- Predictive Modelling
+- Machine Learning Workflow
+- Feature Selection
+- Categorical Encoding
+- One-Hot Encoding
+- Correlation Analysis
+- Data Grouping
+- Training and Testing Data
+- Decision Tree Classifier
+- Model Training
+- Decision Tree Visualization
+- IF-THEN Decision Rules
+- Model Prediction
+- Prediction Probability
+- Scikit-learn
+- Pandas
+- Matplotlib
+
+---
+
 ## How to Run
 
 ### 1. Install Required Libraries
@@ -621,8 +733,14 @@ Make sure the required CSV files are available in the same working directory whe
 - Performed a one-sample Z-test using Python.
 - Learned to formulate null and alternative hypotheses.
 - Interpreted test statistics and p-values.
+- Learned the fundamentals of predictive modelling using Scikit-learn.
+- Implemented a Decision Tree Classifier for customer subscription prediction.
+- Practiced training and testing data splitting.
+- Visualized decision trees and extracted IF-THEN rules.
+- Made predictions for new customer records.
+- Estimated prediction probabilities using `predict_proba()`.
 - Developed problem-solving skills through practical exercises.
 
 ---
 
-**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Probability | Conditional Probability | Bayes' Theorem | Covariance | Correlation | Outlier Detection | Normal Distribution | Descriptive Statistics | Skewness | Kurtosis | Sampling Techniques | Hypothesis Testing | Pearson Correlation Test | Z-Test | Data Analytics
+**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Probability | Conditional Probability | Bayes' Theorem | Covariance | Correlation | Outlier Detection | Normal Distribution | Descriptive Statistics | Skewness | Kurtosis | Sampling Techniques | Hypothesis Testing | Pearson Correlation Test | Z-Test | Predictive Modelling | Machine Learning | Decision Tree Classifier | Scikit-learn | Data Analytics
