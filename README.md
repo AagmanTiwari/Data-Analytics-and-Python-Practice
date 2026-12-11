@@ -2,9 +2,9 @@
 
 ## Overview
 
-This repository contains hands-on Python assignments and practical exercises focused on data manipulation, data cleaning, ETL operations, probability, statistical analysis, sampling techniques, hypothesis testing, predictive modelling, and data visualization using Python libraries.
+This repository contains hands-on Python assignments and practical exercises focused on programming fundamentals, data manipulation, data cleaning, ETL operations, probability, statistical analysis, sampling techniques, hypothesis testing, predictive modelling, and data visualization.
 
-The objective is to strengthen programming fundamentals and develop practical experience in solving data-related problems.
+The repository is continuously updated as I practise new concepts, work with different datasets, and improve my Python and data analytics skills.
 
 ## Technologies Used
 
@@ -223,7 +223,7 @@ Create the following dataset using Pandas.
 
 This section focuses on statistical analysis using Python. The exercises explore covariance and correlation between numerical variables, data visualization, and outlier detection and handling using the Interquartile Range (IQR) method.
 
-Two different datasets are used to practice these statistical concepts: employee-related data and the Iris dataset.
+Two different datasets are used to practise these statistical concepts: employee-related data and the Iris dataset.
 
 ## Files Included
 
@@ -689,6 +689,83 @@ The dataset contains the following attributes:
 
 ---
 
+# Day 09 – Additional Data Analysis and Statistical Practice
+
+<text color="secondary">**Status: Work in Progress**</text>
+
+## Overview
+
+This section contains additional practice exercises focused on strengthening data analysis and statistical skills using Python.
+
+The practice currently includes further exploration of a sales dataset and exercises involving normal and skewed distributions. More questions, datasets, and statistical exercises will be added as the practice continues.
+
+## Files Included
+
+| File              | Description                                                             |
+| ----------------- | ----------------------------------------------------------------------- |
+| `Untitled4.ipynb` | Ongoing practice covering sales data analysis and statistical exercises |
+
+## Practice Areas
+
+### Part A – Sales Dataset Analysis
+
+Using the sales dataset, practise the following operations:
+
+- Load and explore the dataset using Pandas.
+- Examine dataset shape, information, data types, and descriptive statistics.
+- Count categorical values.
+- Identify unique values and distinct counts.
+- Standardize inconsistent categorical values.
+- Filter records based on conditions.
+- Calculate mean values for selected groups.
+- Calculate the Interquartile Range (IQR).
+- Find the 30th percentile.
+- Calculate variance and standard deviation.
+- Calculate the coefficient of variation.
+- Explore skewness and kurtosis.
+- Visualize categorical frequencies using bar charts.
+
+### Part B – Normal and Skewed Data
+
+- Generate random values from a normal distribution.
+- Experiment with different mean and standard deviation values.
+- Visualize distributions using histograms.
+- Calculate mean, median, and mode.
+- Explore the shape and characteristics of distributions.
+- Practise statistical analysis using generated data.
+
+## Key Concepts Being Practised
+
+- Dataset Exploration
+- Pandas DataFrame Operations
+- Data Cleaning
+- Value Counts
+- Unique Values
+- Data Filtering
+- Group-Based Analysis
+- Percentiles
+- Interquartile Range (IQR)
+- Variance
+- Standard Deviation
+- Coefficient of Variation
+- Skewness
+- Kurtosis
+- Normal Distribution
+- Skewed Distribution
+- Histogram
+- Data Visualization
+
+## Ongoing Work
+
+- Continue practising on the existing sales dataset.
+- Solve additional questions using the same dataset.
+- Explore and analyse other datasets.
+- Add more statistical exercises.
+- Improve independent problem-solving and implementation skills.
+- Update this section as new exercises and notebooks are added.
+
+---
+
 ## How to Run
 
 ### 1. Install Required Libraries
@@ -711,13 +788,13 @@ Navigate to the respective assignment folder and open the required `.ipynb` file
 
 Run the notebook cells sequentially.
 
-Make sure the required CSV files are available in the same working directory whenever applicable.
+Make sure the required CSV files are available in the appropriate working directory whenever applicable.
 
 ## Learning Outcomes
 
 - Gained practical experience in Python programming.
 - Understood ETL operations using Pandas and NumPy.
-- Practiced data cleaning and preprocessing techniques.
+- Practised data cleaning and preprocessing techniques.
 - Learned to perform filtering, statistical analysis, and aggregation.
 - Understood probability and conditional probability.
 - Applied Bayes' Theorem to a medical testing scenario.
@@ -725,22 +802,23 @@ Make sure the required CSV files are available in the same working directory whe
 - Learned to identify and handle outliers using the IQR method.
 - Generated and analyzed normally distributed and skewed data.
 - Performed normality testing and interpreted p-values.
-- Practiced descriptive statistical analysis using real-world sales data.
+- Practised descriptive statistical analysis using sales data.
 - Calculated measures of dispersion, skewness, and kurtosis.
 - Implemented simple random, systematic, stratified, and cluster sampling.
 - Compared sample sizes and average examination scores.
-- Practiced Pearson correlation hypothesis testing.
+- Practised Pearson correlation hypothesis testing.
 - Performed a one-sample Z-test using Python.
 - Learned to formulate null and alternative hypotheses.
 - Interpreted test statistics and p-values.
 - Learned the fundamentals of predictive modelling using Scikit-learn.
 - Implemented a Decision Tree Classifier for customer subscription prediction.
-- Practiced training and testing data splitting.
+- Practised training and testing data splitting.
 - Visualized decision trees and extracted IF-THEN rules.
 - Made predictions for new customer records.
 - Estimated prediction probabilities using `predict_proba()`.
+- Continued practising data exploration and statistical analysis across datasets.
 - Developed problem-solving skills through practical exercises.
 
 ---
 
-**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Probability | Conditional Probability | Bayes' Theorem | Covariance | Correlation | Outlier Detection | Normal Distribution | Descriptive Statistics | Skewness | Kurtosis | Sampling Techniques | Hypothesis Testing | Pearson Correlation Test | Z-Test | Predictive Modelling | Machine Learning | Decision Tree Classifier | Scikit-learn | Data Analytics
+**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Data Manipulation | Probability | Conditional Probability | Bayes' Theorem | Covariance | Correlation | Outlier Detection | Normal Distribution | Descriptive Statistics | Skewness | Kurtosis | Sampling Techniques | Hypothesis Testing | Pearson Correlation Test | Z-Test | Predictive Modelling | Machine Learning | Decision Tree Classifier | Scikit-learn | Data Analytics
