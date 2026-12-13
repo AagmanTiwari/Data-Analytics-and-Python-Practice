@@ -2,9 +2,9 @@
 
 ## Overview
 
-This repository contains hands-on Python assignments and practical exercises focused on programming fundamentals, data manipulation, data cleaning, ETL operations, probability, statistical analysis, sampling techniques, hypothesis testing, predictive modelling, and data visualization.
+This repository contains hands-on Python assignments and practical exercises focused on data manipulation, data cleaning, ETL operations, probability, statistical analysis, sampling techniques, hypothesis testing, machine learning, and data visualization using Python libraries.
 
-The repository is continuously updated as I practise new concepts, work with different datasets, and improve my Python and data analytics skills.
+The objective is to strengthen programming fundamentals and develop practical experience in solving data-related problems.
 
 ## Technologies Used
 
@@ -28,12 +28,12 @@ This assignment focuses on performing **Extract, Transform, and Load (ETL)** ope
 
 ## Files Included
 
-| File                   | Description                                     |
-| ---------------------- | ----------------------------------------------- |
-| `Question_01.ipynb`    | Employee dataset creation and data manipulation |
-| `Question_02.ipynb`    | Employee salary dataset ETL operations          |
-| `employee_salary.csv`  | Original employee salary dataset                |
-| `cleaned_Employee.csv` | Cleaned and processed employee dataset          |
+| File | Description |
+|---|---|
+| `Question_01.ipynb` | Employee dataset creation and data manipulation |
+| `Question_02.ipynb` | Employee salary dataset ETL operations |
+| `employee_salary.csv` | Original employee salary dataset |
+| `cleaned_Employee.csv` | Cleaned and processed employee dataset |
 
 ## Tasks Performed
 
@@ -108,12 +108,12 @@ The exercises cover practical scenarios involving customer purchasing behavior, 
 
 ## Files Included
 
-| File                | Description                                     |
-| ------------------- | ----------------------------------------------- |
-| `Question-01.ipynb` | Customer purchase probability based on gender   |
-| `Question-02.ipynb` | Student passing probability based on gender     |
-| `Question-03.ipynb` | Titanic survival probability based on gender    |
-| `Question-04.ipynb` | Medical test probability and Bayes' Theorem     |
+| File | Description |
+|---|---|
+| `Question-01.ipynb` | Customer purchase probability based on gender |
+| `Question-02.ipynb` | Student passing probability based on gender |
+| `Question-03.ipynb` | Titanic survival probability based on gender |
+| `Question-04.ipynb` | Medical test probability and Bayes' Theorem |
 | `Question-05.ipynb` | Student performance probability based on gender |
 
 ## Questions and Tasks
@@ -123,9 +123,9 @@ The exercises cover practical scenarios involving customer purchasing behavior, 
 A company collected purchase information from 100 customers.
 
 | Gender | Purchased | Not Purchased |
-| ------ | --------: | ------------: |
-| Male   |        30 |            20 |
-| Female |        35 |            15 |
+|---|---:|---:|
+| Male | 30 | 20 |
+| Female | 35 | 15 |
 
 **Task:**
 
@@ -137,7 +137,7 @@ A company collected purchase information from 100 customers.
 
 Create a student dataset using Pandas containing gender and examination results.
 
-**Task:**
+**Tasks:**
 
 - Create a Pandas DataFrame.
 - Calculate the probability of passing given that the student is female.
@@ -161,12 +161,12 @@ Using the Titanic dataset, calculate the probability of survival given that the 
 
 A hospital conducted a health screening of 1,000 people.
 
-| Category                       | Number of People |
-| ------------------------------ | ---------------: |
-| People with disease            |              200 |
-| People without disease         |              800 |
-| Tested positive among diseased |              180 |
-| Tested positive among healthy  |               80 |
+| Category | Number of People |
+|---|---:|
+| People with disease | 200 |
+| People without disease | 800 |
+| Tested positive among diseased | 180 |
+| Tested positive among healthy | 80 |
 
 **Tasks:**
 
@@ -182,17 +182,17 @@ A hospital conducted a health screening of 1,000 people.
 Create the following dataset using Pandas.
 
 | Student | Gender | Passed |
-| ------- | ------ | ------ |
-| A       | Male   | Yes    |
-| B       | Female | Yes    |
-| C       | Male   | No     |
-| D       | Female | Yes    |
-| E       | Male   | Yes    |
-| F       | Female | No     |
-| G       | Male   | Yes    |
-| H       | Female | No     |
-| I       | Male   | No     |
-| J       | Female | Yes    |
+|---|---|---|
+| A | Male | Yes |
+| B | Female | Yes |
+| C | Male | No |
+| D | Female | Yes |
+| E | Male | Yes |
+| F | Female | No |
+| G | Male | Yes |
+| H | Female | No |
+| I | Male | No |
+| J | Female | Yes |
 
 **Tasks:**
 
@@ -223,14 +223,14 @@ Create the following dataset using Pandas.
 
 This section focuses on statistical analysis using Python. The exercises explore covariance and correlation between numerical variables, data visualization, and outlier detection and handling using the Interquartile Range (IQR) method.
 
-Two different datasets are used to practise these statistical concepts: employee-related data and the Iris dataset.
+Two different datasets are used to practice these statistical concepts: employee-related data and the Iris dataset.
 
 ## Files Included
 
-| File                | Description                                                                        |
-| ------------------- | ---------------------------------------------------------------------------------- |
+| File | Description |
+|---|---|
 | `Question-01.ipynb` | Covariance, correlation, and outlier analysis using years of experience and salary |
-| `Question-02.ipynb` | Covariance, correlation, and outlier analysis using the Iris dataset               |
+| `Question-02.ipynb` | Covariance, correlation, and outlier analysis using the Iris dataset |
 
 ## Questions and Tasks
 
@@ -290,8 +290,8 @@ This section focuses on generating random numbers from a normal distribution and
 
 ## Files Included
 
-| File                        | Description                                                                 |
-| --------------------------- | --------------------------------------------------------------------------- |
+| File | Description |
+|---|---|
 | `Normal_Distribution.ipynb` | Random data generation, normal distribution analysis, and normality testing |
 
 ## Tasks Performed
@@ -351,10 +351,10 @@ This section focuses on descriptive statistical analysis using Python and Pandas
 
 ## Files Included
 
-| File                           | Description                                                              |
-| ------------------------------ | ------------------------------------------------------------------------ |
+| File | Description |
+|---|---|
 | `descriptive_statistics.ipynb` | Jupyter Notebook covering descriptive statistics and sales data analysis |
-| `k_circle_sales.csv`           | Sales dataset used for statistical analysis                              |
+| `k_circle_sales.csv` | Sales dataset used for statistical analysis |
 
 ## Tasks and Questions
 
@@ -422,10 +422,10 @@ This section focuses on understanding and implementing different sampling techni
 
 ## Files Included
 
-| File             | Description                                                                  |
-| ---------------- | ---------------------------------------------------------------------------- |
+| File | Description |
+|---|---|
 | `Sampling.ipynb` | Jupyter Notebook covering different sampling techniques and their comparison |
-| `students.csv`   | Student dataset used for sampling analysis                                   |
+| `students.csv` | Student dataset used for sampling analysis |
 
 ## Questions and Tasks
 
@@ -508,11 +508,11 @@ This section focuses on performing statistical hypothesis tests using Python. Th
 
 ## Files Included
 
-| File                       | Description                                                   |
-| -------------------------- | ------------------------------------------------------------- |
-| `HypothesisTesting.ipynb`  | Pearson correlation hypothesis testing using the Iris dataset |
-| `HypothesisTesting1.ipynb` | One-sample Z-test using Iris petal length                     |
-| `iris.csv`                 | Iris dataset used for correlation analysis                    |
+| File | Description |
+|---|---|
+| `HypothesisTesting.ipynb` | Pearson correlation hypothesis testing using the Iris dataset |
+| `HypothesisTesting1.ipynb` | One-sample Z-test using Iris petal length |
+| `iris.csv` | Iris dataset used for correlation analysis |
 
 ## Questions and Tasks
 
@@ -522,8 +522,8 @@ Using the Iris dataset, analyze the relationship between `petal_length` and `pet
 
 **Hypotheses:**
 
-- **Null Hypothesis (H₀):** There is no significant correlation between petal length and petal width (\(\rho = 0\)).
-- **Alternative Hypothesis (H₁):** There is a significant correlation between petal length and petal width (\(\rho \neq 0\)).
+- **Null Hypothesis (H₀):** There is no significant correlation between petal length and petal width (ρ = 0).
+- **Alternative Hypothesis (H₁):** There is a significant correlation between petal length and petal width (ρ ≠ 0).
 
 **Tasks:**
 
@@ -543,8 +543,8 @@ Perform a one-sample two-tailed Z-test to determine whether the mean petal lengt
 
 **Hypotheses:**
 
-- **Null Hypothesis (H₀):** The population mean petal length is equal to 3.5 cm (\(\mu = 3.5\)).
-- **Alternative Hypothesis (H₁):** The population mean petal length is not equal to 3.5 cm (\(\mu \neq 3.5\)).
+- **Null Hypothesis (H₀):** The population mean petal length is equal to 3.5 cm (μ = 3.5).
+- **Alternative Hypothesis (H₁):** The population mean petal length is not equal to 3.5 cm (μ ≠ 3.5).
 
 **Tasks:**
 
@@ -581,188 +581,204 @@ Perform a one-sample two-tailed Z-test to determine whether the mean petal lengt
 
 ## Overview
 
-This section focuses on building a predictive machine learning model using Python and Scikit-learn. The exercise uses a customer dataset to predict whether a customer will subscribe to a bank term deposit based on customer information and previous campaign outcomes.
-
-A Decision Tree Classifier is implemented to understand the machine learning workflow, analyze customer data, visualize decision-making, extract decision rules, and make predictions for new customers.
+This section introduces predictive modelling using a Decision Tree Classifier. A small bank customer dataset is used to predict whether a customer will subscribe to a term deposit based on selected customer attributes.
 
 ## Files Included
 
-| File                         | Description                                                                     |
-| ---------------------------- | ------------------------------------------------------------------------------- |
-| `Predictive Modelling.ipynb` | Jupyter Notebook covering predictive modelling using a Decision Tree Classifier |
+| File | Description |
+|---|---|
+| `Predictive Modelling.ipynb` | Decision Tree classification and prediction practice |
 
-## Objective
+## Tasks Performed
 
-Predict whether a customer will subscribe to a bank term deposit.
+### 1. Dataset Creation and Exploration
 
-The dataset contains the following attributes:
+- Create a sample bank customer dataset using Pandas.
+- Work with customer attributes such as age, job, balance, previous success, and subscription status.
+- Explore the dataset.
 
-- Age
-- Job
-- Account Balance
-- Previous Campaign Outcome
+### 2. Data Preprocessing
 
-**Target Variable:** `Subscribed`
+- Convert categorical variables using Pandas `get_dummies()`.
+- Use `drop_first=True` during one-hot encoding.
+- Generate a correlation matrix.
+- Examine correlations with the subscription target.
 
-- Yes – Customer subscribes.
-- No – Customer does not subscribe.
-
-## Steps and Tasks
-
-### Step 01 – Import Required Libraries
-
-- Import Pandas for dataset creation and manipulation.
-- Import Scikit-learn for machine learning operations.
-- Import Matplotlib for decision tree visualization.
-
-### Step 02 – Create the Dataset
-
-- Create a customer dataset using Python.
-- Convert the dataset into a Pandas DataFrame.
-- Display customer information.
-
-### Step 03 – Correlation Analysis
-
-- Convert categorical variables into numerical format using `pd.get_dummies()`.
-- Calculate the correlation matrix.
-- Analyze the correlation of attributes with the target variable.
-
-### Step 04 – Customer Age Group Analysis
+### 3. Feature Engineering
 
 - Create age groups using `pd.cut()`.
 - Categorize customers into Young, Middle, and Senior groups.
-- Analyze subscription counts across age groups.
 
-### Step 05 – Build the Decision Tree Classifier
+### 4. Model Building
 
-- Import `DecisionTreeClassifier` and `train_test_split`.
-- Separate independent variables (X) and the target variable (y).
-- Prepare the input features for model training.
-- Divide the dataset into training and testing sets.
-- Build a Decision Tree Classifier with a controlled depth.
-- Train the model using training data.
+- Separate selected input features and the target variable.
+- Split data into training and testing sets.
+- Use stratified splitting.
+- Train a `DecisionTreeClassifier`.
+- Configure the model with `max_depth=3`.
 
-### Step 06 – Visualize the Decision Tree
+### 5. Model Visualization and Interpretation
 
-- Import `plot_tree` from Scikit-learn.
-- Visualize the trained decision tree.
-- Display feature names and class labels.
+- Visualize the trained decision tree using `plot_tree()`.
+- Extract decision rules using `export_text()`.
 
-### Step 07 – Extract IF-THEN Decision Rules
+### 6. Prediction on New Customer Data
 
-- Import `export_text`.
-- Extract decision rules from the trained model.
-- Understand how the model makes predictions.
-
-### Step 08 – Predict for a New Customer
-
-- Create a new customer record.
-- Encode categorical variables.
-- Align the new customer's features with the training data.
-- Predict whether the customer will subscribe.
-
-### Step 09 – Probability Estimation
-
-- Use `predict_proba()` to estimate prediction probabilities.
-- Display the probability of the customer not subscribing.
-- Display the probability of the customer subscribing.
+- Prepare a new customer record.
+- Encode and align the input features.
+- Predict the subscription result.
+- Calculate prediction probabilities using `predict_proba()`.
 
 ## Key Concepts Covered
 
 - Predictive Modelling
-- Machine Learning Workflow
-- Feature Selection
-- Categorical Encoding
-- One-Hot Encoding
-- Correlation Analysis
-- Data Grouping
-- Training and Testing Data
+- Classification
 - Decision Tree Classifier
-- Model Training
+- Feature Selection
+- One-Hot Encoding
+- Feature Engineering
+- Training and Testing Data
+- Stratified Train-Test Split
 - Decision Tree Visualization
-- IF-THEN Decision Rules
+- Decision Rules
 - Model Prediction
 - Prediction Probability
-- Scikit-learn
-- Pandas
-- Matplotlib
 
 ---
 
-# Day 09 – Additional Data Analysis and Statistical Practice
+# Day 09 – Additional Data Analysis and Lab Practice
 
-<text color="secondary">**Status: Work in Progress**</text>
+**Status: Work in Progress**
 
 ## Overview
 
-This section contains additional practice exercises focused on strengthening data analysis and statistical skills using Python.
+This section contains additional hands-on practice using the sales dataset and lab-style questions. The objective is to strengthen Python, Pandas, NumPy, statistical analysis, data preprocessing, and data visualization skills.
 
-The practice currently includes further exploration of a sales dataset and exercises involving normal and skewed distributions. More questions, datasets, and statistical exercises will be added as the practice continues.
+This section is still being developed. More exercises, questions, datasets, and code improvements will be added as practice continues.
 
 ## Files Included
 
-| File              | Description                                                             |
-| ----------------- | ----------------------------------------------------------------------- |
-| `Untitled4.ipynb` | Ongoing practice covering sales data analysis and statistical exercises |
+| File | Description |
+|---|---|
+| `LabSamplePaper.ipynb` | Lab-style practice covering data analysis, statistics, probability, and data visualization |
+| `Untitled4.ipynb` | Additional data analysis and statistical practice notebook |
+| `k_circle_sales.csv` | Sales dataset used for data analysis and lab practice |
 
-## Practice Areas
+## Practice Covered So Far
 
-### Part A – Sales Dataset Analysis
+### 1. Sales Dataset Exploration
 
-Using the sales dataset, practise the following operations:
-
-- Load and explore the dataset using Pandas.
-- Examine dataset shape, information, data types, and descriptive statistics.
+- Load the sales dataset using Pandas.
+- Display the first records.
+- Explore the number of rows and columns.
+- Inspect column names and data types.
+- Generate descriptive statistics.
 - Count categorical values.
-- Identify unique values and distinct counts.
-- Standardize inconsistent categorical values.
-- Filter records based on conditions.
-- Calculate mean values for selected groups.
-- Calculate the Interquartile Range (IQR).
-- Find the 30th percentile.
-- Calculate variance and standard deviation.
-- Calculate the coefficient of variation.
-- Explore skewness and kurtosis.
-- Visualize categorical frequencies using bar charts.
+- Find unique values in dataset columns.
 
-### Part B – Normal and Skewed Data
+### 2. Data Cleaning and Filtering
 
-- Generate random values from a normal distribution.
-- Experiment with different mean and standard deviation values.
-- Visualize distributions using histograms.
+- Normalize inconsistent category labels.
+- Replace inconsistent values in `Item_Fat_Content`.
+- Filter Soft Drinks records.
+- Calculate mean item weight.
+- Filter records based on profit.
+- Apply multiple conditions to create filtered DataFrames.
+
+### 3. Measures of Dispersion
+
+- Calculate Interquartile Range (IQR).
+- Calculate percentiles.
+- Calculate variance.
+- Calculate standard deviation.
+- Calculate coefficient of variation.
+
+### 4. Skewness and Kurtosis
+
+- Calculate skewness and kurtosis.
+- Analyze numerical distributions.
+- Examine distribution characteristics using statistical measures.
+
+### 5. Normal and Skewed Distribution
+
+- Generate 500 random values from a normal distribution.
+- Use a mean of 50 and standard deviation of 5.
 - Calculate mean, median, and mode.
-- Explore the shape and characteristics of distributions.
-- Practise statistical analysis using generated data.
+- Plot histograms.
+- Transform normally distributed data into skewed data.
+- Compare normal and skewed distributions.
 
-## Key Concepts Being Practised
+### 6. Missing Value Handling
 
-- Dataset Exploration
+- Identify missing values.
+- Calculate the median of `Item_Weight`.
+- Fill missing numerical values using the median.
+- Handle missing categorical values.
+
+### 7. Covariance and Correlation
+
+- Calculate covariance between `Item_MRP` and `Item_Weight`.
+- Calculate correlation between `Item_Outlet_Sales` and `Profit`.
+- Visualize the relationship using a scatter plot.
+
+### 8. DataFrame Filtering
+
+- Filter records where item weight is greater than 15.
+- Select records belonging to `Snack Foods`.
+- Filter records based on `Outlet_Location_Type`.
+- Combine multiple conditions using Boolean indexing.
+
+### 9. Outlier Detection
+
+- Calculate Q1, Q3, and IQR.
+- Determine lower and upper boundaries.
+- Identify outliers in `Item_MRP`.
+- Visualize distributions using box plots.
+- Compare mean values before and after filtering.
+
+### 10. Conditional Probability Practice
+
+- Filter the dataset to select Snack Foods.
+- Count records belonging to Tier 3 outlets.
+- Count records with Medium outlet size.
+- Count records satisfying both conditions.
+- Calculate conditional probability using the filtered dataset.
+
+## Key Concepts Being Practiced
+
 - Pandas DataFrame Operations
+- NumPy
+- Data Exploration
 - Data Cleaning
-- Value Counts
-- Unique Values
+- Missing Value Imputation
+- Boolean Indexing
 - Data Filtering
-- Group-Based Analysis
-- Percentiles
-- Interquartile Range (IQR)
-- Variance
-- Standard Deviation
+- Descriptive Statistics
+- Mean, Median, and Mode
+- Variance and Standard Deviation
+- Percentiles and IQR
 - Coefficient of Variation
-- Skewness
-- Kurtosis
+- Skewness and Kurtosis
 - Normal Distribution
 - Skewed Distribution
+- Covariance and Correlation
+- Scatter Plot
 - Histogram
-- Data Visualization
+- Box Plot
+- Outlier Detection
+- Conditional Probability
 
 ## Ongoing Work
 
-- Continue practising on the existing sales dataset.
-- Solve additional questions using the same dataset.
-- Explore and analyse other datasets.
-- Add more statistical exercises.
-- Improve independent problem-solving and implementation skills.
-- Update this section as new exercises and notebooks are added.
+- Complete the unfinished normal-distribution exercise.
+- Fix incomplete and incorrect code cells.
+- Continue practising questions using the sales dataset.
+- Add exercises using other datasets.
+- Improve code readability and organization.
+- Validate notebook outputs and interpretations.
+- Add more practical questions and visualizations.
+
+**Note:** This section is not yet complete. The notebooks and exercises will be updated as additional practice is performed.
 
 ---
 
@@ -788,13 +804,13 @@ Navigate to the respective assignment folder and open the required `.ipynb` file
 
 Run the notebook cells sequentially.
 
-Make sure the required CSV files are available in the appropriate working directory whenever applicable.
+Make sure the required CSV files are available in the correct working directory whenever applicable.
 
 ## Learning Outcomes
 
 - Gained practical experience in Python programming.
 - Understood ETL operations using Pandas and NumPy.
-- Practised data cleaning and preprocessing techniques.
+- Practiced data cleaning and preprocessing techniques.
 - Learned to perform filtering, statistical analysis, and aggregation.
 - Understood probability and conditional probability.
 - Applied Bayes' Theorem to a medical testing scenario.
@@ -802,23 +818,17 @@ Make sure the required CSV files are available in the appropriate working direct
 - Learned to identify and handle outliers using the IQR method.
 - Generated and analyzed normally distributed and skewed data.
 - Performed normality testing and interpreted p-values.
-- Practised descriptive statistical analysis using sales data.
+- Practiced descriptive statistical analysis using real-world sales data.
 - Calculated measures of dispersion, skewness, and kurtosis.
 - Implemented simple random, systematic, stratified, and cluster sampling.
 - Compared sample sizes and average examination scores.
-- Practised Pearson correlation hypothesis testing.
+- Practiced Pearson correlation hypothesis testing.
 - Performed a one-sample Z-test using Python.
 - Learned to formulate null and alternative hypotheses.
-- Interpreted test statistics and p-values.
-- Learned the fundamentals of predictive modelling using Scikit-learn.
-- Implemented a Decision Tree Classifier for customer subscription prediction.
-- Practised training and testing data splitting.
-- Visualized decision trees and extracted IF-THEN rules.
-- Made predictions for new customer records.
-- Estimated prediction probabilities using `predict_proba()`.
-- Continued practising data exploration and statistical analysis across datasets.
-- Developed problem-solving skills through practical exercises.
+- Practiced predictive modelling using a Decision Tree Classifier.
+- Explored feature encoding, feature engineering, and model prediction.
+- Continued developing practical skills through lab-style data analysis exercises.
 
 ---
 
-**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Data Manipulation | Probability | Conditional Probability | Bayes' Theorem | Covariance | Correlation | Outlier Detection | Normal Distribution | Descriptive Statistics | Skewness | Kurtosis | Sampling Techniques | Hypothesis Testing | Pearson Correlation Test | Z-Test | Predictive Modelling | Machine Learning | Decision Tree Classifier | Scikit-learn | Data Analytics
+**Focus Areas:** Python | Pandas | NumPy | ETL | Data Cleaning | Probability | Conditional Probability | Bayes' Theorem | Covariance | Correlation | Outlier Detection | Normal Distribution | Descriptive Statistics | Skewness | Kurtosis | Sampling Techniques | Hypothesis Testing | Decision Tree | Classification | Data Visualization | Data Analytics
